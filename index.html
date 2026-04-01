@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joplin Grace Wahlang | Creative Developer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="aurora-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">JGW.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#connect">Connect</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <h2 class="greeting">Hello, I am</h2>
+            <h1 class="title">Joplin Grace <br> Wahlang</h1>
+            <p class="subtitle">Crafting ethereal digital experiences through elegant code and intuitive design.</p>
+            <a href="#vision" class="btn-glass">Explore My Work</a>
+        </div>
+    </section>
+
+    <section id="vision" class="vision-section">
+        <div class="container">
+            <h2 class="section-title reveal">Creative Vision</h2>
+            <div class="glass-grid">
+                <div class="glass-card reveal" style="transition-delay: 0.1s;">
+                    <h3>Fluid Interfaces</h3>
+                    <p>Designing seamless, user-centric frontends that feel organic and respond intuitively to human interaction.</p>
+                </div>
+                <div class="glass-card reveal" style="transition-delay: 0.2s;">
+                    <h3>Robust Architecture</h3>
+                    <p>Building secure, scalable backend systems that power complex applications without compromising elegance.</p>
+                </div>
+                <div class="glass-card reveal" style="transition-delay: 0.3s;">
+                    <h3>Interactive Motion</h3>
+                    <p>Implementing purposeful animations that guide the user's eye and elevate the overall digital narrative.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="connect" class="connect-section">
+        <div class="container">
+            <h2 class="section-title reveal">Let's Connect</h2>
+            <div class="glass-form-wrapper reveal">
+                <form id="contactForm" class="glass-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" id="submitBtn" class="btn-glass solid">Send Message</button>
+                    <p id="responseMsg"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
